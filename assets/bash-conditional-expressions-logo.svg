@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Bash Conditional Expressions logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="url(#bg)"/>
+  <rect x="92" y="120" width="328" height="272" rx="28" fill="#0b1220" stroke="url(#accent)" stroke-width="12"/>
+  <path d="M124 164h264" stroke="#22c55e" stroke-width="12" stroke-linecap="round"/>
+  <path d="M132 226h100" stroke="#60a5fa" stroke-width="18" stroke-linecap="round"/>
+  <path d="M132 278h168" stroke="#f59e0b" stroke-width="18" stroke-linecap="round"/>
+  <path d="M132 330h132" stroke="#ef4444" stroke-width="18" stroke-linecap="round"/>
+  <text x="256" y="214" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="34" font-weight="700" fill="#e5e7eb">if [ ]</text>
+  <text x="256" y="370" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="30" fill="#d1d5db">Bash Conditional Expressions</text>
+</svg>
