@@ -1,7 +1,7 @@
 # Bash Conditional Expressions
 
 <p align="center">
-  <img src="assets/bash-conditional-expressions-logo.svg" alt="Bash Conditional Expressions logo" width="180" />
+  <img src="assets/thumbnail.png" alt="Bash Conditional Expressions logo" width="180" />
 </p>
 
 <p align="center">
